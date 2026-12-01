@@ -1,0 +1,81 @@
+slurmstepd: info: Setting TMPDIR to /scratch/12238968. Previous errors about TMPDIR can be discarded
+=== Config 1: 20000 x 50 (gaussian) ===
+Config: N=20000 p=50 seed=42 noise_std=0.500
+Max |beta - beta_true|: 0.008139
+RMS |beta - beta_true|: 0.003066
+Solver: gaussian
+Time to compute XtX: 0.202811 s
+Time to compute Xty: 0.002238 s
+Time to solve system: 0.000057 s
+Total compute time: 0.205106 s
+=== Config 1: 20000 x 50 (gauss_jordan) ===
+Config: N=20000 p=50 seed=42 noise_std=0.500
+Max |beta - beta_true|: 0.008139
+RMS |beta - beta_true|: 0.003066
+Solver: gauss_jordan
+Time to compute XtX: 0.201979 s
+Time to compute Xty: 0.002230 s
+Time to solve system: 0.000072 s
+Total compute time: 0.204282 s
+=== Config 2: 50000 x 300 (gaussian) ===
+Config: N=50000 p=300 seed=42 noise_std=0.500
+Max |beta - beta_true|: 0.007840
+RMS |beta - beta_true|: 0.002276
+Solver: gaussian
+Time to compute XtX: 18.988904 s
+Time to compute Xty: 0.042528 s
+Time to solve system: 0.002975 s
+Total compute time: 19.034407 s
+=== Config 2: 50000 x 300 (gauss_jordan) ===
+Config: N=50000 p=300 seed=42 noise_std=0.500
+Max |beta - beta_true|: 0.007840
+RMS |beta - beta_true|: 0.002276
+Solver: gauss_jordan
+Time to compute XtX: 19.013608 s
+Time to compute Xty: 0.042444 s
+Time to solve system: 0.007277 s
+Total compute time: 19.063329 s
+=== Config 3: 2000 x 2000 (gaussian) ===
+Config: N=2000 p=2000 seed=42 noise_std=0.500
+Max |beta - beta_true|: 30.288211
+RMS |beta - beta_true|: 8.956685
+Solver: gaussian
+Time to compute XtX: 14.752229 s
+Time to compute Xty: 0.006753 s
+Time to solve system: 0.997807 s
+Total compute time: 15.756790 s
+=== Config 3: 2000 x 2000 (gauss_jordan) ===
+Config: N=2000 p=2000 seed=42 noise_std=0.500
+Max |beta - beta_true|: 30.288211
+RMS |beta - beta_true|: 8.956685
+Solver: gauss_jordan
+Time to compute XtX: 14.735495 s
+Time to compute Xty: 0.006742 s
+Time to solve system: 3.382408 s
+Total compute time: 18.124645 s
+
+*****************************************************************************
+*                                                                           *
+*                    JOB EFFICIENCY REPORT (seff 12238968)                   *
+*                                                                           *
+*****************************************************************************
+
+Job ID: 12238968
+Cluster: finisterrae3
+User/Group: curso373/ulc
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:01:15
+CPU Efficiency: 93.75% of 00:01:20 core-walltime
+Job Wall-clock time: 00:01:20
+Memory Utilized: 119.69 MB
+Memory Efficiency: 2.92% of 4.00 GB
+
+ +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ ++   Memory Efficiency is too small. Please review the requested memory. ++
+ ++ It seems that you do not need that much memory so we recommend        ++
+ ++ requesting less memory in other similar jobs.                         ++
+ +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+*****************************************************************************
+

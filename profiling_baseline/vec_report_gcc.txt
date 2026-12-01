@@ -1,0 +1,306 @@
+gemm.c:16:3: missed: couldn't vectorize loop
+gemm.c:16:3: missed: not vectorized: multiple nested loops.
+gemm.c:18:9: missed: couldn't vectorize loop
+gemm.c:18:9: missed: not vectorized: control flow in loop.
+gemm.c:22:13: missed: couldn't vectorize loop
+gemm.c:23:32: missed: not vectorized: complicated access pattern.
+gemv.c:14:7: missed: couldn't vectorize loop
+gemv.c:14:7: missed: not vectorized: control flow in loop.
+gemv.c:18:9: missed: couldn't vectorize loop
+gemv.c:19:20: missed: not vectorized: complicated access pattern.
+gaussian.c:91:5: missed: couldn't vectorize loop
+gaussian.c:91:5: missed: not vectorized: control flow in loop.
+gaussian.c:95:9: missed: couldn't vectorize loop
+gaussian.c:96:21: missed: not vectorized: complicated access pattern.
+gaussian.c:52:5: missed: couldn't vectorize loop
+gaussian.c:52:5: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+gaussian.c:66:13: optimized: loop vectorized using 64 byte vectors
+gaussian.c:66:13: optimized:  loop versioned for vectorization because of possible aliasing
+gaussian.c:66:13: optimized: loop vectorized using 32 byte vectors
+gaussian.c:57:9: missed: couldn't vectorize loop
+gaussian.c:59:32: missed: not vectorized: unsupported use in stmt.
+gaussian.c:52:5: missed: couldn't vectorize loop
+gaussian.c:52:5: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+gaussian.c:77:9: missed: couldn't vectorize loop
+gaussian.c:84:38: missed: not vectorized: complicated access pattern.
+gaussian.c:83:13: optimized: loop vectorized using 64 byte vectors
+gaussian.c:83:13: optimized:  loop versioned for vectorization because of possible aliasing
+gaussian.c:83:13: optimized: loop vectorized using 32 byte vectors
+gaussian.c:66:13: optimized: loop vectorized using 64 byte vectors
+gaussian.c:66:13: optimized:  loop versioned for vectorization because of possible aliasing
+gaussian.c:66:13: optimized: loop vectorized using 32 byte vectors
+gaussian.c:57:9: missed: couldn't vectorize loop
+gaussian.c:59:32: missed: not vectorized: unsupported use in stmt.
+gaussian.c:41:5: missed: couldn't vectorize loop
+gaussian.c:44:34: missed: statement clobbers memory: __builtin_memcpy (_289, _158, _311);
+gaussian.c:34:19: missed: statement clobbers memory: aug_129 = malloc (_5);
+gaussian.c:44:34: missed: statement clobbers memory: __builtin_memcpy (_289, _158, _311);
+gaussian.c:104:5: missed: statement clobbers memory: free (aug_129);
+gauss_jordan.c:78:5: missed: couldn't vectorize loop
+gauss_jordan.c:79:22: missed: not vectorized: no vectype for stmt: _88 = *_84;
+ scalar_type: double
+gauss_jordan.c:28:5: missed: couldn't vectorize loop
+gauss_jordan.c:28:5: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+gauss_jordan.c:63:9: missed: couldn't vectorize loop
+gauss_jordan.c:63:9: missed: not vectorized: control flow in loop.
+gauss_jordan.c:70:13: optimized: loop vectorized using 64 byte vectors
+gauss_jordan.c:70:13: optimized:  loop versioned for vectorization because of possible aliasing
+gauss_jordan.c:70:13: optimized: loop vectorized using 32 byte vectors
+gauss_jordan.c:55:9: optimized: loop vectorized using 64 byte vectors
+gauss_jordan.c:55:9: optimized: loop vectorized using 32 byte vectors
+gauss_jordan.c:42:13: optimized: loop vectorized using 64 byte vectors
+gauss_jordan.c:42:13: optimized:  loop versioned for vectorization because of possible aliasing
+gauss_jordan.c:42:13: optimized: loop vectorized using 32 byte vectors
+gauss_jordan.c:33:9: missed: couldn't vectorize loop
+gauss_jordan.c:35:32: missed: not vectorized: unsupported use in stmt.
+gauss_jordan.c:16:5: missed: couldn't vectorize loop
+gauss_jordan.c:18:34: missed: statement clobbers memory: __builtin_memcpy (_321, _315, _332);
+gauss_jordan.c:9:19: missed: statement clobbers memory: aug_114 = malloc (_5);
+gauss_jordan.c:81:5: missed: statement clobbers memory: free (aug_114);
+gauss_jordan.c:18:34: missed: statement clobbers memory: __builtin_memcpy (_321, _315, _332);
+linreg.c:55:21: missed: couldn't vectorize loop
+linreg.c:55:21: missed: not vectorized: control flow in loop.
+linreg.c:57:23: missed: couldn't vectorize loop
+linreg.c:58:20: missed: statement clobbers memory: xij_40 = rng_gaussian ();
+linreg.c:51:21: missed: couldn't vectorize loop
+linreg.c:52:34: missed: statement clobbers memory: _1 = rng_uniform ();
+linreg.c:52:34: missed: statement clobbers memory: _1 = rng_uniform ();
+linreg.c:58:20: missed: statement clobbers memory: xij_40 = rng_gaussian ();
+linreg.c:62:31: missed: statement clobbers memory: _17 = rng_gaussian ();
+linreg.c:108:5: missed: couldn't vectorize loop
+linreg.c:108:5: missed: not vectorized: control flow in loop.
+/mnt/netapp1/Optcesga_FT2_RHEL7/2020/gentoo/22072020/usr/include/stdlib.h:363:16: missed: statement clobbers memory: _93 = strtol (_3, 0B, 10);
+/mnt/netapp1/Optcesga_FT2_RHEL7/2020/gentoo/22072020/usr/include/stdlib.h:363:16: missed: statement clobbers memory: _97 = strtol (_4, 0B, 10);
+linreg.c:108:9: missed: statement clobbers memory: _9 = strcmp (_8, "gaussian");
+linreg.c:109:9: missed: statement clobbers memory: _10 = strcmp (_8, "gauss_jordan");
+linreg.c:134:7: missed: statement clobbers memory: fprintf (stderr.8_20, "Unexpected argument \'%s\'.\n", _117);
+linreg.c:128:19: missed: statement clobbers memory: noise_std_109 = strtod (_8, &end);
+linreg.c:130:9: missed: statement clobbers memory: fprintf (stderr.7_19, "Expected noise_std, got \'%s\'.\n", _199);
+linreg.c:121:26: missed: statement clobbers memory: parsed_seed_112 = strtol (_8, &end, 10);
+linreg.c:123:9: missed: statement clobbers memory: fprintf (stderr.4_15, "Expected a seed or solver name, got \'%s\'.\n", _116);
+linreg.c:140:3: missed: statement clobbers memory: printf ("Config: N=%d p=%d seed=%u noise_std=%.3f\n", _91, _95, seed_227, noise_std_229);
+linreg.c:142:3: missed: statement clobbers memory: rng_seed (seed_227);
+linreg.c:144:23: missed: statement clobbers memory: X_73 = malloc (_24);
+linreg.c:145:23: missed: statement clobbers memory: beta_true_75 = malloc (_26);
+linreg.c:146:23: missed: statement clobbers memory: y_77 = malloc (_28);
+linreg.c:147:23: missed: statement clobbers memory: XtX_79 = malloc (_32);
+linreg.c:148:23: missed: statement clobbers memory: Xty_81 = malloc (_26);
+linreg.c:149:23: missed: statement clobbers memory: beta_83 = malloc (_26);
+linreg.c:156:3: missed: statement clobbers memory: generate_data (X_73, beta_true_75, y_77, _91, _95, noise_std_229);
+timer.h:6:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+timer.h:7:3: missed: statement clobbers memory: clock_gettime (1, &t0);
+timer.h:8:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+linreg.c:162:3: missed: statement clobbers memory: compute_XtX (X_73, XtX_79, _91, _95);
+timer.h:6:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+timer.h:7:3: missed: statement clobbers memory: clock_gettime (1, &t1);
+timer.h:8:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+linreg.c:165:3: missed: statement clobbers memory: compute_Xty (X_73, y_77, Xty_81, _91, _95);
+timer.h:6:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+timer.h:7:3: missed: statement clobbers memory: clock_gettime (1, &t2);
+timer.h:8:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+linreg.c:168:7: missed: statement clobbers memory: _46 = strcmp (solver_225, "gauss_jordan");
+linreg.c:171:5: missed: statement clobbers memory: gaussian_elimination_solve (XtX_79, Xty_81, beta_83, _95);
+linreg.c:169:5: missed: statement clobbers memory: gauss_jordan_solve (XtX_79, Xty_81, beta_83, _95);
+timer.h:6:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+timer.h:7:3: missed: statement clobbers memory: clock_gettime (1, &t3);
+timer.h:8:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+linreg.c:81:16: missed: statement clobbers memory: rms_201 = sqrt (_200);
+linreg.c:82:3: missed: statement clobbers memory: printf ("Max |beta - beta_true|: %.6f\n", max_diff_59);
+linreg.c:83:3: missed: statement clobbers memory: printf ("RMS |beta - beta_true|: %.6f\n", rms_201);
+linreg.c:177:3: missed: statement clobbers memory: printf ("Solver: %s\n", solver_225);
+linreg.c:178:3: missed: statement clobbers memory: printf ("Time to compute XtX: %.6f s\n", _169);
+linreg.c:179:3: missed: statement clobbers memory: printf ("Time to compute Xty: %.6f s\n", _158);
+linreg.c:180:3: missed: statement clobbers memory: printf ("Time to solve system: %.6f s\n", _147);
+linreg.c:181:3: missed: statement clobbers memory: printf ("Total compute time: %.6f s\n", _136);
+linreg.c:183:3: missed: statement clobbers memory: free (X_73);
+linreg.c:184:3: missed: statement clobbers memory: free (beta_true_75);
+linreg.c:185:3: missed: statement clobbers memory: free (y_77);
+linreg.c:186:3: missed: statement clobbers memory: free (XtX_79);
+linreg.c:187:3: missed: statement clobbers memory: free (Xty_81);
+linreg.c:188:3: missed: statement clobbers memory: free (beta_83);
+linreg.c:152:5: missed: statement clobbers memory: __builtin_fwrite ("Allocation failed (try smaller N/p).\n", 1, 37, stderr.9_45);
+linreg.c:111:9: missed: statement clobbers memory: __builtin_fwrite ("Specify only one solver.\n", 1, 25, stderr.1_11);
+linreg.c:91:5: missed: statement clobbers memory: fprintf (stderr.0_2, "Usage: %s N p [seed] [noise_std] [gaussian|gauss_jordan]\n       %s N p [gaussian|gauss_jordan] [seed] [noise_std]\n", _1, _1);
+gemm.c:16:21: missed: couldn't vectorize loop
+gemm.c:16:21: missed: not vectorized: multiple nested loops.
+gemm.c:18:27: missed: couldn't vectorize loop
+gemm.c:18:27: missed: not vectorized: control flow in loop.
+gemm.c:22:31: missed: couldn't vectorize loop
+gemm.c:23:32: missed: not vectorized: complicated access pattern.
+gemv.c:14:25: missed: couldn't vectorize loop
+gemv.c:14:25: missed: not vectorized: control flow in loop.
+gemv.c:18:27: missed: couldn't vectorize loop
+gemv.c:19:20: missed: not vectorized: complicated access pattern.
+gaussian.c:91:27: missed: couldn't vectorize loop
+gaussian.c:91:27: missed: not vectorized: control flow in loop.
+gaussian.c:95:31: missed: couldn't vectorize loop
+gaussian.c:96:21: missed: not vectorized: complicated access pattern.
+gaussian.c:52:23: missed: couldn't vectorize loop
+gaussian.c:52:23: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+gaussian.c:66:31: optimized: loop vectorized using 32 byte vectors
+gaussian.c:66:31: optimized:  loop versioned for vectorization because of possible aliasing
+gaussian.c:66:31: optimized: loop vectorized using 16 byte vectors
+gaussian.c:57:31: missed: couldn't vectorize loop
+gaussian.c:32:6: missed: not vectorized: unsupported use in stmt.
+gaussian.c:52:23: missed: couldn't vectorize loop
+gaussian.c:52:23: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+gaussian.c:77:31: missed: couldn't vectorize loop
+gaussian.c:84:20: missed: not vectorized: complicated access pattern.
+gaussian.c:83:31: optimized: loop vectorized using 32 byte vectors
+gaussian.c:83:31: optimized:  loop versioned for vectorization because of possible aliasing
+gaussian.c:83:31: optimized: loop vectorized using 16 byte vectors
+gaussian.c:66:31: optimized: loop vectorized using 32 byte vectors
+gaussian.c:66:31: optimized:  loop versioned for vectorization because of possible aliasing
+gaussian.c:66:31: optimized: loop vectorized using 16 byte vectors
+gaussian.c:57:31: missed: couldn't vectorize loop
+gaussian.c:32:6: missed: not vectorized: unsupported use in stmt.
+gaussian.c:41:23: missed: couldn't vectorize loop
+gaussian.c:44:34: missed: statement clobbers memory: __builtin_memcpy (_292, _299, _295);
+gaussian.c:34:19: missed: statement clobbers memory: aug_129 = malloc (_5);
+gaussian.c:44:34: missed: statement clobbers memory: __builtin_memcpy (_292, _299, _295);
+gaussian.c:104:5: missed: statement clobbers memory: free (aug_129);
+gauss_jordan.c:78:23: optimized: loop vectorized using 16 byte vectors
+gauss_jordan.c:28:23: missed: couldn't vectorize loop
+gauss_jordan.c:28:23: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+gauss_jordan.c:63:27: missed: couldn't vectorize loop
+gauss_jordan.c:63:27: missed: not vectorized: control flow in loop.
+gauss_jordan.c:70:31: optimized: loop vectorized using 32 byte vectors
+gauss_jordan.c:70:31: optimized:  loop versioned for vectorization because of possible aliasing
+gauss_jordan.c:70:31: optimized: loop vectorized using 16 byte vectors
+gauss_jordan.c:55:27: optimized: loop vectorized using 32 byte vectors
+gauss_jordan.c:55:27: optimized: loop vectorized using 16 byte vectors
+gauss_jordan.c:42:31: optimized: loop vectorized using 32 byte vectors
+gauss_jordan.c:42:31: optimized:  loop versioned for vectorization because of possible aliasing
+gauss_jordan.c:42:31: optimized: loop vectorized using 16 byte vectors
+gauss_jordan.c:33:31: missed: couldn't vectorize loop
+gauss_jordan.c:5:6: missed: not vectorized: unsupported use in stmt.
+gauss_jordan.c:16:23: missed: couldn't vectorize loop
+gauss_jordan.c:18:34: missed: statement clobbers memory: __builtin_memcpy (_305, _302, _308);
+gauss_jordan.c:9:19: missed: statement clobbers memory: aug_114 = malloc (_5);
+gauss_jordan.c:18:34: missed: statement clobbers memory: __builtin_memcpy (_305, _302, _308);
+gauss_jordan.c:81:5: missed: statement clobbers memory: free (aug_114);
+rng.c:29:22: missed: statement clobbers memory: _1 = log (_27);
+rng.c:29:10: missed: statement clobbers memory: _31 = sqrt (_2);
+linreg.c:55:21: missed: couldn't vectorize loop
+linreg.c:55:21: missed: not vectorized: control flow in loop.
+linreg.c:57:23: missed: couldn't vectorize loop
+linreg.c:58:20: missed: statement clobbers memory: xij_40 = rng_gaussian ();
+linreg.c:51:21: missed: couldn't vectorize loop
+linreg.c:52:34: missed: statement clobbers memory: _1 = rng_uniform ();
+linreg.c:52:34: missed: statement clobbers memory: _1 = rng_uniform ();
+linreg.c:58:20: missed: statement clobbers memory: xij_40 = rng_gaussian ();
+linreg.c:62:31: missed: statement clobbers memory: _17 = rng_gaussian ();
+linreg.c:108:5: missed: couldn't vectorize loop
+linreg.c:108:5: missed: not vectorized: control flow in loop.
+/mnt/netapp1/Optcesga_FT2_RHEL7/2020/gentoo/22072020/usr/include/stdlib.h:363:16: missed: statement clobbers memory: _93 = strtol (_3, 0B, 10);
+/mnt/netapp1/Optcesga_FT2_RHEL7/2020/gentoo/22072020/usr/include/stdlib.h:363:16: missed: statement clobbers memory: _97 = strtol (_4, 0B, 10);
+linreg.c:108:9: missed: statement clobbers memory: _9 = strcmp (_8, "gaussian");
+linreg.c:109:9: missed: statement clobbers memory: _10 = strcmp (_8, "gauss_jordan");
+linreg.c:134:7: missed: statement clobbers memory: fprintf (stderr.8_20, "Unexpected argument \'%s\'.\n", _117);
+linreg.c:128:19: missed: statement clobbers memory: noise_std_109 = strtod (_8, &end);
+linreg.c:130:9: missed: statement clobbers memory: fprintf (stderr.7_19, "Expected noise_std, got \'%s\'.\n", _199);
+linreg.c:121:26: missed: statement clobbers memory: parsed_seed_112 = strtol (_8, &end, 10);
+linreg.c:123:9: missed: statement clobbers memory: fprintf (stderr.4_15, "Expected a seed or solver name, got \'%s\'.\n", _116);
+linreg.c:140:3: missed: statement clobbers memory: printf ("Config: N=%d p=%d seed=%u noise_std=%.3f\n", _91, _95, seed_227, noise_std_229);
+linreg.c:142:3: missed: statement clobbers memory: rng_seed (seed_227);
+linreg.c:144:23: missed: statement clobbers memory: X_73 = malloc (_24);
+linreg.c:145:23: missed: statement clobbers memory: beta_true_75 = malloc (_26);
+linreg.c:146:23: missed: statement clobbers memory: y_77 = malloc (_28);
+linreg.c:147:23: missed: statement clobbers memory: XtX_79 = malloc (_32);
+linreg.c:148:23: missed: statement clobbers memory: Xty_81 = malloc (_26);
+linreg.c:149:23: missed: statement clobbers memory: beta_83 = malloc (_26);
+linreg.c:156:3: missed: statement clobbers memory: generate_data (X_73, beta_true_75, y_77, _91, _95, noise_std_229);
+timer.h:6:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+timer.h:7:3: missed: statement clobbers memory: clock_gettime (1, &t0);
+timer.h:8:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+linreg.c:162:3: missed: statement clobbers memory: compute_XtX (X_73, XtX_79, _91, _95);
+timer.h:6:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+timer.h:7:3: missed: statement clobbers memory: clock_gettime (1, &t1);
+timer.h:8:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+linreg.c:165:3: missed: statement clobbers memory: compute_Xty (X_73, y_77, Xty_81, _91, _95);
+timer.h:6:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+timer.h:7:3: missed: statement clobbers memory: clock_gettime (1, &t2);
+timer.h:8:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+linreg.c:168:7: missed: statement clobbers memory: _46 = strcmp (solver_225, "gauss_jordan");
+linreg.c:171:5: missed: statement clobbers memory: gaussian_elimination_solve (XtX_79, Xty_81, beta_83, _95);
+linreg.c:169:5: missed: statement clobbers memory: gauss_jordan_solve (XtX_79, Xty_81, beta_83, _95);
+timer.h:6:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+timer.h:7:3: missed: statement clobbers memory: clock_gettime (1, &t3);
+timer.h:8:3: missed: statement clobbers memory: __asm__ __volatile__("" :  :  : "memory");
+linreg.c:81:16: missed: statement clobbers memory: rms_201 = sqrt (_200);
+linreg.c:82:3: missed: statement clobbers memory: printf ("Max |beta - beta_true|: %.6f\n", max_diff_59);
+linreg.c:83:3: missed: statement clobbers memory: printf ("RMS |beta - beta_true|: %.6f\n", rms_201);
+linreg.c:177:3: missed: statement clobbers memory: printf ("Solver: %s\n", solver_225);
+linreg.c:178:3: missed: statement clobbers memory: printf ("Time to compute XtX: %.6f s\n", _169);
+linreg.c:179:3: missed: statement clobbers memory: printf ("Time to compute Xty: %.6f s\n", _158);
+linreg.c:180:3: missed: statement clobbers memory: printf ("Time to solve system: %.6f s\n", _147);
+linreg.c:181:3: missed: statement clobbers memory: printf ("Total compute time: %.6f s\n", _136);
+linreg.c:183:3: missed: statement clobbers memory: free (X_73);
+linreg.c:184:3: missed: statement clobbers memory: free (beta_true_75);
+linreg.c:185:3: missed: statement clobbers memory: free (y_77);
+linreg.c:186:3: missed: statement clobbers memory: free (XtX_79);
+linreg.c:187:3: missed: statement clobbers memory: free (Xty_81);
+linreg.c:188:3: missed: statement clobbers memory: free (beta_83);
+linreg.c:152:5: missed: statement clobbers memory: __builtin_fwrite ("Allocation failed (try smaller N/p).\n", 1, 37, stderr.9_45);
+linreg.c:111:9: missed: statement clobbers memory: __builtin_fwrite ("Specify only one solver.\n", 1, 25, stderr.1_11);
+linreg.c:91:5: missed: statement clobbers memory: fprintf (stderr.0_2, "Usage: %s N p [seed] [noise_std] [gaussian|gauss_jordan]\n       %s N p [gaussian|gauss_jordan] [seed] [noise_std]\n", _1, _1);
+gemm.c:16:21: missed: couldn't vectorize loop
+gemm.c:16:21: missed: not vectorized: multiple nested loops.
+gemm.c:18:27: missed: couldn't vectorize loop
+gemm.c:18:27: missed: not vectorized: control flow in loop.
+gemm.c:22:31: missed: couldn't vectorize loop
+gemm.c:23:32: missed: not vectorized: complicated access pattern.
+gemv.c:14:25: missed: couldn't vectorize loop
+gemv.c:14:25: missed: not vectorized: control flow in loop.
+gemv.c:18:27: missed: couldn't vectorize loop
+gemv.c:19:20: missed: not vectorized: complicated access pattern.
+gaussian.c:91:27: missed: couldn't vectorize loop
+gaussian.c:91:27: missed: not vectorized: control flow in loop.
+gaussian.c:95:31: missed: couldn't vectorize loop
+gaussian.c:96:21: missed: not vectorized: complicated access pattern.
+gaussian.c:52:23: missed: couldn't vectorize loop
+gaussian.c:52:23: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+gaussian.c:66:31: optimized: loop vectorized using 32 byte vectors
+gaussian.c:66:31: optimized:  loop versioned for vectorization because of possible aliasing
+gaussian.c:66:31: optimized: loop vectorized using 16 byte vectors
+gaussian.c:57:31: missed: couldn't vectorize loop
+gaussian.c:32:6: missed: not vectorized: unsupported use in stmt.
+gaussian.c:52:23: missed: couldn't vectorize loop
+gaussian.c:52:23: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+gaussian.c:77:31: missed: couldn't vectorize loop
+gaussian.c:84:20: missed: not vectorized: complicated access pattern.
+gaussian.c:83:31: optimized: loop vectorized using 32 byte vectors
+gaussian.c:83:31: optimized:  loop versioned for vectorization because of possible aliasing
+gaussian.c:83:31: optimized: loop vectorized using 16 byte vectors
+gaussian.c:66:31: optimized: loop vectorized using 32 byte vectors
+gaussian.c:66:31: optimized:  loop versioned for vectorization because of possible aliasing
+gaussian.c:66:31: optimized: loop vectorized using 16 byte vectors
+gaussian.c:57:31: missed: couldn't vectorize loop
+gaussian.c:32:6: missed: not vectorized: unsupported use in stmt.
+gaussian.c:41:23: missed: couldn't vectorize loop
+gaussian.c:44:34: missed: statement clobbers memory: __builtin_memcpy (_292, _299, _295);
+gaussian.c:34:19: missed: statement clobbers memory: aug_129 = malloc (_5);
+gaussian.c:44:34: missed: statement clobbers memory: __builtin_memcpy (_292, _299, _295);
+gaussian.c:104:5: missed: statement clobbers memory: free (aug_129);
+gauss_jordan.c:78:23: optimized: loop vectorized using 16 byte vectors
+gauss_jordan.c:28:23: missed: couldn't vectorize loop
+gauss_jordan.c:28:23: missed: not vectorized: loop nest containing two or more consecutive inner loops cannot be vectorized
+gauss_jordan.c:63:27: missed: couldn't vectorize loop
+gauss_jordan.c:63:27: missed: not vectorized: control flow in loop.
+gauss_jordan.c:70:31: optimized: loop vectorized using 32 byte vectors
+gauss_jordan.c:70:31: optimized:  loop versioned for vectorization because of possible aliasing
+gauss_jordan.c:70:31: optimized: loop vectorized using 16 byte vectors
+gauss_jordan.c:55:27: optimized: loop vectorized using 32 byte vectors
+gauss_jordan.c:55:27: optimized: loop vectorized using 16 byte vectors
+gauss_jordan.c:42:31: optimized: loop vectorized using 32 byte vectors
+gauss_jordan.c:42:31: optimized:  loop versioned for vectorization because of possible aliasing
+gauss_jordan.c:42:31: optimized: loop vectorized using 16 byte vectors
+gauss_jordan.c:33:31: missed: couldn't vectorize loop
+gauss_jordan.c:5:6: missed: not vectorized: unsupported use in stmt.
+gauss_jordan.c:16:23: missed: couldn't vectorize loop
+gauss_jordan.c:18:34: missed: statement clobbers memory: __builtin_memcpy (_305, _302, _308);
+gauss_jordan.c:9:19: missed: statement clobbers memory: aug_114 = malloc (_5);
+gauss_jordan.c:18:34: missed: statement clobbers memory: __builtin_memcpy (_305, _302, _308);
+gauss_jordan.c:81:5: missed: statement clobbers memory: free (aug_114);
+rng.c:29:22: missed: statement clobbers memory: _1 = log (_27);
+rng.c:29:10: missed: statement clobbers memory: _31 = sqrt (_2);
