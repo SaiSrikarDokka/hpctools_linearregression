@@ -29,7 +29,7 @@
 //     }
 
 // }
-
+// Since $X^T X is symmetric, compute only the upper triangle (b >= a) and mirror the lower triangle once at the end.
 void compute_XtX(const double X[], double XtX[], int N, int p) {
     memset(XtX, 0, (size_t)p * (size_t)p * sizeof(double));
 
@@ -38,9 +38,15 @@ void compute_XtX(const double X[], double XtX[], int N, int p) {
         for (int a = 0; a < p; a++) {
             double xia = Xi[a];
             double *restrict XtXa = &XtX[(size_t)a * p];
-            for (int b = 0; b < p; b++) {
+            for (int b = a; b < p; b++) {
                 XtXa[b] += xia * Xi[b];
             }
+        }
+    }
+
+    for (int a = 0; a < p; a++) {
+        for (int b = a + 1; b < p; b++) {
+            XtX[(size_t)b * p + a] = XtX[(size_t)a * p + b];
         }
     }
 }
