@@ -1,0 +1,16 @@
+
+ Performance counter stats for './linreg_opt 50000 300 42 gaussian':
+
+     3,378,784,396      cycles:u                                                    
+     7,222,558,175      instructions:u            #    2.14  insn per cycle         
+     1,998,800,616      L1-dcache-loads:u                                           
+       320,172,158      L1-dcache-load-misses:u   #   16.02% of all L1-dcache accesses
+         1,003,049      LLC-loads:u                                                 
+           374,029      LLC-load-misses:u         #   37.29% of all LL-cache accesses
+
+       1.250874828 seconds time elapsed
+
+       1.230177000 seconds user
+       0.015965000 seconds sys
+
+

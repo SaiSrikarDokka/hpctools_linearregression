@@ -1,0 +1,80 @@
+=== Config 1: 20000 x 50 (gaussian) ===
+Config: N=20000 p=50 seed=42 noise_std=0.500
+Max |beta - beta_true|: 0.008139
+RMS |beta - beta_true|: 0.003066
+Solver: gaussian
+Time to compute XtX: 0.007451 s
+Time to compute Xty: 0.000389 s
+Time to solve system: 0.000030 s
+Total compute time: 0.007870 s
+=== Config 1: 20000 x 50 (gauss_jordan) ===
+Config: N=20000 p=50 seed=42 noise_std=0.500
+Max |beta - beta_true|: 0.008139
+RMS |beta - beta_true|: 0.003066
+Solver: gauss_jordan
+Time to compute XtX: 0.007170 s
+Time to compute Xty: 0.000371 s
+Time to solve system: 0.000035 s
+Total compute time: 0.007577 s
+=== Config 2: 50000 x 300 (gaussian) ===
+Config: N=50000 p=300 seed=42 noise_std=0.500
+Max |beta - beta_true|: 0.007840
+RMS |beta - beta_true|: 0.002276
+Solver: gaussian
+Time to compute XtX: 0.676313 s
+Time to compute Xty: 0.008053 s
+Time to solve system: 0.003170 s
+Total compute time: 0.687535 s
+=== Config 2: 50000 x 300 (gauss_jordan) ===
+Config: N=50000 p=300 seed=42 noise_std=0.500
+Max |beta - beta_true|: 0.007840
+RMS |beta - beta_true|: 0.002276
+Solver: gauss_jordan
+Time to compute XtX: 0.675636 s
+Time to compute Xty: 0.008044 s
+Time to solve system: 0.004538 s
+Total compute time: 0.688219 s
+=== Config 3: 2000 x 2000 (gaussian) ===
+Config: N=2000 p=2000 seed=42 noise_std=0.500
+Max |beta - beta_true|: 30.288210
+RMS |beta - beta_true|: 8.956685
+Solver: gaussian
+Time to compute XtX: 1.493746 s
+Time to compute Xty: 0.002375 s
+Time to solve system: 1.084450 s
+Total compute time: 2.580571 s
+=== Config 3: 2000 x 2000 (gauss_jordan) ===
+Config: N=2000 p=2000 seed=42 noise_std=0.500
+Max |beta - beta_true|: 30.288210
+RMS |beta - beta_true|: 8.956685
+Solver: gauss_jordan
+Time to compute XtX: 1.498982 s
+Time to compute Xty: 0.002348 s
+Time to solve system: 1.639776 s
+Total compute time: 3.141105 s
+
+*****************************************************************************
+*                                                                           *
+*                    JOB EFFICIENCY REPORT (seff 12279371)                   *
+*                                                                           *
+*****************************************************************************
+
+Job ID: 12279371
+Cluster: finisterrae3
+User/Group: curso373/ulc
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:10
+CPU Efficiency: 76.92% of 00:00:13 core-walltime
+Job Wall-clock time: 00:00:13
+Memory Utilized: 40.00 KB
+Memory Efficiency: 0.00% of 4.00 GB
+
+ +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ ++   Memory Efficiency is too small. Please review the requested memory. ++
+ ++ It seems that you do not need that much memory so we recommend        ++
+ ++ requesting less memory in other similar jobs.                         ++
+ +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+*****************************************************************************
+

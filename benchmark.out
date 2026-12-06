@@ -1,4 +1,3 @@
-slurmstepd: info: Setting TMPDIR to /scratch/10375073. Previous errors about TMPDIR can be discarded
 
 ============================================================
 GCC environment
@@ -20,15 +19,15 @@ Optimization   : -O0
 Solver         : gaussian
 Configuration  : N=20000 p=50
 ============================================================
-  Run 1/3 ... 476 ms
-  Run 2/3 ... 480 ms
-  Run 3/3 ... 480 ms
+  Run 1/3 ... 88 ms
+  Run 2/3 ... 92 ms
+  Run 3/3 ... 90 ms
 
   Runs: 3
-  Times: [476, 480, 480]
-  Average: 478.67 ms
-  Min:     476 ms
-  Max:     480 ms
+  Times: [88, 92, 90]
+  Average: 90.00 ms
+  Min:     88 ms
+  Max:     92 ms
 
 
 ============================================================
@@ -37,15 +36,15 @@ Optimization   : -O0
 Solver         : gauss_jordan
 Configuration  : N=20000 p=50
 ============================================================
-  Run 1/3 ... 482 ms
-  Run 2/3 ... 477 ms
-  Run 3/3 ... 480 ms
+  Run 1/3 ... 90 ms
+  Run 2/3 ... 88 ms
+  Run 3/3 ... 88 ms
 
   Runs: 3
-  Times: [482, 477, 480]
-  Average: 479.67 ms
-  Min:     477 ms
-  Max:     482 ms
+  Times: [90, 88, 88]
+  Average: 88.67 ms
+  Min:     88 ms
+  Max:     90 ms
 
 
 ============================================================
@@ -54,15 +53,15 @@ Optimization   : -O0
 Solver         : gaussian
 Configuration  : N=50000 p=300
 ============================================================
-  Run 1/3 ... 95216 ms
-  Run 2/3 ... 93475 ms
-  Run 3/3 ... 94518 ms
+  Run 1/3 ... 7766 ms
+  Run 2/3 ... 7781 ms
+  Run 3/3 ... 7823 ms
 
   Runs: 3
-  Times: [95216, 93475, 94518]
-  Average: 94403.00 ms
-  Min:     93475 ms
-  Max:     95216 ms
+  Times: [7766, 7781, 7823]
+  Average: 7790.00 ms
+  Min:     7766 ms
+  Max:     7823 ms
 
 
 ============================================================
@@ -71,15 +70,15 @@ Optimization   : -O0
 Solver         : gauss_jordan
 Configuration  : N=50000 p=300
 ============================================================
-  Run 1/3 ... 93819 ms
-  Run 2/3 ... 94720 ms
-  Run 3/3 ... 103913 ms
+  Run 1/3 ... 7780 ms
+  Run 2/3 ... 7862 ms
+  Run 3/3 ... 7831 ms
 
   Runs: 3
-  Times: [93819, 94720, 103913]
-  Average: 97484.00 ms
-  Min:     93819 ms
-  Max:     103913 ms
+  Times: [7780, 7862, 7831]
+  Average: 7824.33 ms
+  Min:     7780 ms
+  Max:     7862 ms
 
 
 ============================================================
@@ -88,15 +87,15 @@ Optimization   : -O0
 Solver         : gaussian
 Configuration  : N=2000 p=2000
 ============================================================
-  Run 1/3 ... 69813 ms
-  Run 2/3 ... 69976 ms
-  Run 3/3 ... 69048 ms
+  Run 1/3 ... 23213 ms
+  Run 2/3 ... 23227 ms
+  Run 3/3 ... 23299 ms
 
   Runs: 3
-  Times: [69813, 69976, 69048]
-  Average: 69612.33 ms
-  Min:     69048 ms
-  Max:     69976 ms
+  Times: [23213, 23227, 23299]
+  Average: 23246.33 ms
+  Min:     23213 ms
+  Max:     23299 ms
 
 
 ============================================================
@@ -105,5 +104,1352 @@ Optimization   : -O0
 Solver         : gauss_jordan
 Configuration  : N=2000 p=2000
 ============================================================
-  Run 1/3 ... 88432 ms
-  Run 2/3 ... 
+  Run 1/3 ... 27935 ms
+  Run 2/3 ... 27926 ms
+  Run 3/3 ... 27937 ms
+
+  Runs: 3
+  Times: [27935, 27926, 27937]
+  Average: 27932.67 ms
+  Min:     27926 ms
+  Max:     27937 ms
+
+
+############################################################
+# Compiler       : gcc
+# Optimization   : -O2
+# Extra flags    : -march=native
+############################################################
+
+Building: benchmark_build/linreg_gcc_O2
+Build successful.
+
+============================================================
+Compiler       : gcc
+Optimization   : -O2
+Solver         : gaussian
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 16 ms
+  Run 2/3 ... 16 ms
+  Run 3/3 ... 16 ms
+
+  Runs: 3
+  Times: [16, 16, 16]
+  Average: 16.00 ms
+  Min:     16 ms
+  Max:     16 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -O2
+Solver         : gauss_jordan
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 17 ms
+  Run 2/3 ... 16 ms
+  Run 3/3 ... 16 ms
+
+  Runs: 3
+  Times: [17, 16, 16]
+  Average: 16.33 ms
+  Min:     16 ms
+  Max:     17 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -O2
+Solver         : gaussian
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 1358 ms
+  Run 2/3 ... 1356 ms
+  Run 3/3 ... 1355 ms
+
+  Runs: 3
+  Times: [1358, 1356, 1355]
+  Average: 1356.33 ms
+  Min:     1355 ms
+  Max:     1358 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -O2
+Solver         : gauss_jordan
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 1362 ms
+  Run 2/3 ... 1367 ms
+  Run 3/3 ... 1365 ms
+
+  Runs: 3
+  Times: [1362, 1367, 1365]
+  Average: 1364.67 ms
+  Min:     1362 ms
+  Max:     1367 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -O2
+Solver         : gaussian
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 5097 ms
+  Run 2/3 ... 5167 ms
+  Run 3/3 ... 5071 ms
+
+  Runs: 3
+  Times: [5097, 5167, 5071]
+  Average: 5111.67 ms
+  Min:     5071 ms
+  Max:     5167 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -O2
+Solver         : gauss_jordan
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 6406 ms
+  Run 2/3 ... 6314 ms
+  Run 3/3 ... 6349 ms
+
+  Runs: 3
+  Times: [6406, 6314, 6349]
+  Average: 6356.33 ms
+  Min:     6314 ms
+  Max:     6406 ms
+
+
+############################################################
+# Compiler       : gcc
+# Optimization   : -O3
+# Extra flags    : -march=native
+############################################################
+
+Building: benchmark_build/linreg_gcc_O3
+Build successful.
+
+============================================================
+Compiler       : gcc
+Optimization   : -O3
+Solver         : gaussian
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 8 ms
+  Run 2/3 ... 8 ms
+  Run 3/3 ... 8 ms
+
+  Runs: 3
+  Times: [8, 8, 8]
+  Average: 8.00 ms
+  Min:     8 ms
+  Max:     8 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -O3
+Solver         : gauss_jordan
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 8 ms
+  Run 2/3 ... 8 ms
+  Run 3/3 ... 8 ms
+
+  Runs: 3
+  Times: [8, 8, 8]
+  Average: 8.00 ms
+  Min:     8 ms
+  Max:     8 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -O3
+Solver         : gaussian
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 697 ms
+  Run 2/3 ... 697 ms
+  Run 3/3 ... 696 ms
+
+  Runs: 3
+  Times: [697, 697, 696]
+  Average: 696.67 ms
+  Min:     696 ms
+  Max:     697 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -O3
+Solver         : gauss_jordan
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 698 ms
+  Run 2/3 ... 697 ms
+  Run 3/3 ... 697 ms
+
+  Runs: 3
+  Times: [698, 697, 697]
+  Average: 697.33 ms
+  Min:     697 ms
+  Max:     698 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -O3
+Solver         : gaussian
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 2815 ms
+  Run 2/3 ... 2836 ms
+  Run 3/3 ... 2842 ms
+
+  Runs: 3
+  Times: [2815, 2836, 2842]
+  Average: 2831.00 ms
+  Min:     2815 ms
+  Max:     2842 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -O3
+Solver         : gauss_jordan
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 3491 ms
+  Run 2/3 ... 3637 ms
+  Run 3/3 ... 3559 ms
+
+  Runs: 3
+  Times: [3491, 3637, 3559]
+  Average: 3562.33 ms
+  Min:     3491 ms
+  Max:     3637 ms
+
+
+############################################################
+# Compiler       : gcc
+# Optimization   : -Ofast
+# Extra flags    : -march=native
+############################################################
+
+Building: benchmark_build/linreg_gcc_Ofast
+Build successful.
+
+============================================================
+Compiler       : gcc
+Optimization   : -Ofast
+Solver         : gaussian
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 7 ms
+  Run 2/3 ... 7 ms
+  Run 3/3 ... 7 ms
+
+  Runs: 3
+  Times: [7, 7, 7]
+  Average: 7.00 ms
+  Min:     7 ms
+  Max:     7 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -Ofast
+Solver         : gauss_jordan
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 7 ms
+  Run 2/3 ... 7 ms
+  Run 3/3 ... 7 ms
+
+  Runs: 3
+  Times: [7, 7, 7]
+  Average: 7.00 ms
+  Min:     7 ms
+  Max:     7 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -Ofast
+Solver         : gaussian
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 640 ms
+  Run 2/3 ... 660 ms
+  Run 3/3 ... 638 ms
+
+  Runs: 3
+  Times: [640, 660, 638]
+  Average: 646.00 ms
+  Min:     638 ms
+  Max:     660 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -Ofast
+Solver         : gauss_jordan
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 642 ms
+  Run 2/3 ... 640 ms
+  Run 3/3 ... 638 ms
+
+  Runs: 3
+  Times: [642, 640, 638]
+  Average: 640.00 ms
+  Min:     638 ms
+  Max:     642 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -Ofast
+Solver         : gaussian
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 2752 ms
+  Run 2/3 ... 2760 ms
+  Run 3/3 ... 2769 ms
+
+  Runs: 3
+  Times: [2752, 2760, 2769]
+  Average: 2760.33 ms
+  Min:     2752 ms
+  Max:     2769 ms
+
+
+============================================================
+Compiler       : gcc
+Optimization   : -Ofast
+Solver         : gauss_jordan
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 3427 ms
+  Run 2/3 ... 3505 ms
+  Run 3/3 ... 3568 ms
+
+  Runs: 3
+  Times: [3427, 3505, 3568]
+  Average: 3500.00 ms
+  Min:     3427 ms
+  Max:     3568 ms
+
+
+============================================================
+Intel environment
+============================================================
+ICC:
+icc (ICC) 2021.3.0 20210609
+ICX:
+Intel(R) oneAPI DPC++/C++ Compiler 2021.3.0 (2021.3.0.20210619)
+
+############################################################
+# Compiler       : icc
+# Optimization   : -O0
+# Extra flags    : 
+############################################################
+
+Building: benchmark_build/linreg_icc_O0
+Build successful.
+
+============================================================
+Compiler       : icc
+Optimization   : -O0
+Solver         : gaussian
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 82 ms
+  Run 2/3 ... 82 ms
+  Run 3/3 ... 82 ms
+
+  Runs: 3
+  Times: [82, 82, 82]
+  Average: 82.00 ms
+  Min:     82 ms
+  Max:     82 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O0
+Solver         : gauss_jordan
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 82 ms
+  Run 2/3 ... 83 ms
+  Run 3/3 ... 82 ms
+
+  Runs: 3
+  Times: [82, 83, 82]
+  Average: 82.33 ms
+  Min:     82 ms
+  Max:     83 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O0
+Solver         : gaussian
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 7032 ms
+  Run 2/3 ... 7074 ms
+  Run 3/3 ... 7060 ms
+
+  Runs: 3
+  Times: [7032, 7074, 7060]
+  Average: 7055.33 ms
+  Min:     7032 ms
+  Max:     7074 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O0
+Solver         : gauss_jordan
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 7148 ms
+  Run 2/3 ... 7106 ms
+  Run 3/3 ... 7131 ms
+
+  Runs: 3
+  Times: [7148, 7106, 7131]
+  Average: 7128.33 ms
+  Min:     7106 ms
+  Max:     7148 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O0
+Solver         : gaussian
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 19847 ms
+  Run 2/3 ... 19929 ms
+  Run 3/3 ... 20042 ms
+
+  Runs: 3
+  Times: [19847, 19929, 20042]
+  Average: 19939.33 ms
+  Min:     19847 ms
+  Max:     20042 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O0
+Solver         : gauss_jordan
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 24936 ms
+  Run 2/3 ... 24783 ms
+  Run 3/3 ... 24859 ms
+
+  Runs: 3
+  Times: [24936, 24783, 24859]
+  Average: 24859.33 ms
+  Min:     24783 ms
+  Max:     24936 ms
+
+
+############################################################
+# Compiler       : icc
+# Optimization   : -O2
+# Extra flags    : -march=native
+############################################################
+
+Building: benchmark_build/linreg_icc_O2
+Build successful.
+
+============================================================
+Compiler       : icc
+Optimization   : -O2
+Solver         : gaussian
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 7 ms
+  Run 2/3 ... 7 ms
+  Run 3/3 ... 7 ms
+
+  Runs: 3
+  Times: [7, 7, 7]
+  Average: 7.00 ms
+  Min:     7 ms
+  Max:     7 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O2
+Solver         : gauss_jordan
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 7 ms
+  Run 2/3 ... 7 ms
+  Run 3/3 ... 7 ms
+
+  Runs: 3
+  Times: [7, 7, 7]
+  Average: 7.00 ms
+  Min:     7 ms
+  Max:     7 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O2
+Solver         : gaussian
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 488 ms
+  Run 2/3 ... 486 ms
+  Run 3/3 ... 488 ms
+
+  Runs: 3
+  Times: [488, 486, 488]
+  Average: 487.33 ms
+  Min:     486 ms
+  Max:     488 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O2
+Solver         : gauss_jordan
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 488 ms
+  Run 2/3 ... 487 ms
+  Run 3/3 ... 489 ms
+
+  Runs: 3
+  Times: [488, 487, 489]
+  Average: 488.00 ms
+  Min:     487 ms
+  Max:     489 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O2
+Solver         : gaussian
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 2570 ms
+  Run 2/3 ... 2462 ms
+  Run 3/3 ... 2517 ms
+
+  Runs: 3
+  Times: [2570, 2462, 2517]
+  Average: 2516.33 ms
+  Min:     2462 ms
+  Max:     2570 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O2
+Solver         : gauss_jordan
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 3242 ms
+  Run 2/3 ... 3303 ms
+  Run 3/3 ... 3132 ms
+
+  Runs: 3
+  Times: [3242, 3303, 3132]
+  Average: 3225.67 ms
+  Min:     3132 ms
+  Max:     3303 ms
+
+
+############################################################
+# Compiler       : icc
+# Optimization   : -O3
+# Extra flags    : -march=native
+############################################################
+
+Building: benchmark_build/linreg_icc_O3
+Build successful.
+
+============================================================
+Compiler       : icc
+Optimization   : -O3
+Solver         : gaussian
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 7 ms
+  Run 2/3 ... 7 ms
+  Run 3/3 ... 7 ms
+
+  Runs: 3
+  Times: [7, 7, 7]
+  Average: 7.00 ms
+  Min:     7 ms
+  Max:     7 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O3
+Solver         : gauss_jordan
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 7 ms
+  Run 2/3 ... 7 ms
+  Run 3/3 ... 7 ms
+
+  Runs: 3
+  Times: [7, 7, 7]
+  Average: 7.00 ms
+  Min:     7 ms
+  Max:     7 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O3
+Solver         : gaussian
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 453 ms
+  Run 2/3 ... 452 ms
+  Run 3/3 ... 453 ms
+
+  Runs: 3
+  Times: [453, 452, 453]
+  Average: 452.67 ms
+  Min:     452 ms
+  Max:     453 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O3
+Solver         : gauss_jordan
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 454 ms
+  Run 2/3 ... 454 ms
+  Run 3/3 ... 453 ms
+
+  Runs: 3
+  Times: [454, 454, 453]
+  Average: 453.67 ms
+  Min:     453 ms
+  Max:     454 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O3
+Solver         : gaussian
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 2526 ms
+  Run 2/3 ... 2460 ms
+  Run 3/3 ... 2509 ms
+
+  Runs: 3
+  Times: [2526, 2460, 2509]
+  Average: 2498.33 ms
+  Min:     2460 ms
+  Max:     2526 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -O3
+Solver         : gauss_jordan
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 3293 ms
+  Run 2/3 ... 3257 ms
+  Run 3/3 ... 3142 ms
+
+  Runs: 3
+  Times: [3293, 3257, 3142]
+  Average: 3230.67 ms
+  Min:     3142 ms
+  Max:     3293 ms
+
+
+############################################################
+# Compiler       : icc
+# Optimization   : -Ofast
+# Extra flags    : -march=native
+############################################################
+
+Building: benchmark_build/linreg_icc_Ofast
+Build successful.
+
+============================================================
+Compiler       : icc
+Optimization   : -Ofast
+Solver         : gaussian
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 7 ms
+  Run 2/3 ... 7 ms
+  Run 3/3 ... 7 ms
+
+  Runs: 3
+  Times: [7, 7, 7]
+  Average: 7.00 ms
+  Min:     7 ms
+  Max:     7 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -Ofast
+Solver         : gauss_jordan
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 7 ms
+  Run 2/3 ... 7 ms
+  Run 3/3 ... 7 ms
+
+  Runs: 3
+  Times: [7, 7, 7]
+  Average: 7.00 ms
+  Min:     7 ms
+  Max:     7 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -Ofast
+Solver         : gaussian
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 452 ms
+  Run 2/3 ... 452 ms
+  Run 3/3 ... 453 ms
+
+  Runs: 3
+  Times: [452, 452, 453]
+  Average: 452.33 ms
+  Min:     452 ms
+  Max:     453 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -Ofast
+Solver         : gauss_jordan
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 454 ms
+  Run 2/3 ... 455 ms
+  Run 3/3 ... 454 ms
+
+  Runs: 3
+  Times: [454, 455, 454]
+  Average: 454.33 ms
+  Min:     454 ms
+  Max:     455 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -Ofast
+Solver         : gaussian
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 2559 ms
+  Run 2/3 ... 2544 ms
+  Run 3/3 ... 2484 ms
+
+  Runs: 3
+  Times: [2559, 2544, 2484]
+  Average: 2529.00 ms
+  Min:     2484 ms
+  Max:     2559 ms
+
+
+============================================================
+Compiler       : icc
+Optimization   : -Ofast
+Solver         : gauss_jordan
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 3107 ms
+  Run 2/3 ... 3188 ms
+  Run 3/3 ... 3149 ms
+
+  Runs: 3
+  Times: [3107, 3188, 3149]
+  Average: 3148.00 ms
+  Min:     3107 ms
+  Max:     3188 ms
+
+
+############################################################
+# Compiler       : icx
+# Optimization   : -O0
+# Extra flags    : 
+############################################################
+
+Building: benchmark_build/linreg_icx_O0
+Build successful.
+
+============================================================
+Compiler       : icx
+Optimization   : -O0
+Solver         : gaussian
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 71 ms
+  Run 2/3 ... 71 ms
+  Run 3/3 ... 71 ms
+
+  Runs: 3
+  Times: [71, 71, 71]
+  Average: 71.00 ms
+  Min:     71 ms
+  Max:     71 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O0
+Solver         : gauss_jordan
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 71 ms
+  Run 2/3 ... 71 ms
+  Run 3/3 ... 71 ms
+
+  Runs: 3
+  Times: [71, 71, 71]
+  Average: 71.00 ms
+  Min:     71 ms
+  Max:     71 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O0
+Solver         : gaussian
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 6049 ms
+  Run 2/3 ... 6043 ms
+  Run 3/3 ... 5978 ms
+
+  Runs: 3
+  Times: [6049, 6043, 5978]
+  Average: 6023.33 ms
+  Min:     5978 ms
+  Max:     6049 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O0
+Solver         : gauss_jordan
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 6065 ms
+  Run 2/3 ... 6006 ms
+  Run 3/3 ... 6009 ms
+
+  Runs: 3
+  Times: [6065, 6006, 6009]
+  Average: 6026.67 ms
+  Min:     6006 ms
+  Max:     6065 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O0
+Solver         : gaussian
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 18152 ms
+  Run 2/3 ... 18112 ms
+  Run 3/3 ... 18164 ms
+
+  Runs: 3
+  Times: [18152, 18112, 18164]
+  Average: 18142.67 ms
+  Min:     18112 ms
+  Max:     18164 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O0
+Solver         : gauss_jordan
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 21810 ms
+  Run 2/3 ... 21763 ms
+  Run 3/3 ... 22106 ms
+
+  Runs: 3
+  Times: [21810, 21763, 22106]
+  Average: 21893.00 ms
+  Min:     21763 ms
+  Max:     22106 ms
+
+
+############################################################
+# Compiler       : icx
+# Optimization   : -O2
+# Extra flags    : -march=native
+############################################################
+
+Building: benchmark_build/linreg_icx_O2
+Build successful.
+
+============================================================
+Compiler       : icx
+Optimization   : -O2
+Solver         : gaussian
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 8 ms
+  Run 2/3 ... 8 ms
+  Run 3/3 ... 8 ms
+
+  Runs: 3
+  Times: [8, 8, 8]
+  Average: 8.00 ms
+  Min:     8 ms
+  Max:     8 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O2
+Solver         : gauss_jordan
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 8 ms
+  Run 2/3 ... 8 ms
+  Run 3/3 ... 8 ms
+
+  Runs: 3
+  Times: [8, 8, 8]
+  Average: 8.00 ms
+  Min:     8 ms
+  Max:     8 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O2
+Solver         : gaussian
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 528 ms
+  Run 2/3 ... 529 ms
+  Run 3/3 ... 529 ms
+
+  Runs: 3
+  Times: [528, 529, 529]
+  Average: 528.67 ms
+  Min:     528 ms
+  Max:     529 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O2
+Solver         : gauss_jordan
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 530 ms
+  Run 2/3 ... 530 ms
+  Run 3/3 ... 530 ms
+
+  Runs: 3
+  Times: [530, 530, 530]
+  Average: 530.00 ms
+  Min:     530 ms
+  Max:     530 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O2
+Solver         : gaussian
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 2408 ms
+  Run 2/3 ... 2327 ms
+  Run 3/3 ... 2341 ms
+
+  Runs: 3
+  Times: [2408, 2327, 2341]
+  Average: 2358.67 ms
+  Min:     2327 ms
+  Max:     2408 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O2
+Solver         : gauss_jordan
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 3027 ms
+  Run 2/3 ... 2982 ms
+  Run 3/3 ... 2996 ms
+
+  Runs: 3
+  Times: [3027, 2982, 2996]
+  Average: 3001.67 ms
+  Min:     2982 ms
+  Max:     3027 ms
+
+
+############################################################
+# Compiler       : icx
+# Optimization   : -O3
+# Extra flags    : -march=native
+############################################################
+
+Building: benchmark_build/linreg_icx_O3
+Build successful.
+
+============================================================
+Compiler       : icx
+Optimization   : -O3
+Solver         : gaussian
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 8 ms
+  Run 2/3 ... 8 ms
+  Run 3/3 ... 8 ms
+
+  Runs: 3
+  Times: [8, 8, 8]
+  Average: 8.00 ms
+  Min:     8 ms
+  Max:     8 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O3
+Solver         : gauss_jordan
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 8 ms
+  Run 2/3 ... 8 ms
+  Run 3/3 ... 8 ms
+
+  Runs: 3
+  Times: [8, 8, 8]
+  Average: 8.00 ms
+  Min:     8 ms
+  Max:     8 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O3
+Solver         : gaussian
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 529 ms
+  Run 2/3 ... 528 ms
+  Run 3/3 ... 529 ms
+
+  Runs: 3
+  Times: [529, 528, 529]
+  Average: 528.67 ms
+  Min:     528 ms
+  Max:     529 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O3
+Solver         : gauss_jordan
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 529 ms
+  Run 2/3 ... 530 ms
+  Run 3/3 ... 529 ms
+
+  Runs: 3
+  Times: [529, 530, 529]
+  Average: 529.33 ms
+  Min:     529 ms
+  Max:     530 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O3
+Solver         : gaussian
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 2368 ms
+  Run 2/3 ... 2346 ms
+  Run 3/3 ... 2408 ms
+
+  Runs: 3
+  Times: [2368, 2346, 2408]
+  Average: 2374.00 ms
+  Min:     2346 ms
+  Max:     2408 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -O3
+Solver         : gauss_jordan
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 3127 ms
+  Run 2/3 ... 3052 ms
+  Run 3/3 ... 2985 ms
+
+  Runs: 3
+  Times: [3127, 3052, 2985]
+  Average: 3054.67 ms
+  Min:     2985 ms
+  Max:     3127 ms
+
+
+############################################################
+# Compiler       : icx
+# Optimization   : -Ofast
+# Extra flags    : -march=native
+############################################################
+
+Building: benchmark_build/linreg_icx_Ofast
+Build successful.
+
+============================================================
+Compiler       : icx
+Optimization   : -Ofast
+Solver         : gaussian
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 9 ms
+  Run 2/3 ... 9 ms
+  Run 3/3 ... 9 ms
+
+  Runs: 3
+  Times: [9, 9, 9]
+  Average: 9.00 ms
+  Min:     9 ms
+  Max:     9 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -Ofast
+Solver         : gauss_jordan
+Configuration  : N=20000 p=50
+============================================================
+  Run 1/3 ... 9 ms
+  Run 2/3 ... 9 ms
+  Run 3/3 ... 9 ms
+
+  Runs: 3
+  Times: [9, 9, 9]
+  Average: 9.00 ms
+  Min:     9 ms
+  Max:     9 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -Ofast
+Solver         : gaussian
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 528 ms
+  Run 2/3 ... 529 ms
+  Run 3/3 ... 529 ms
+
+  Runs: 3
+  Times: [528, 529, 529]
+  Average: 528.67 ms
+  Min:     528 ms
+  Max:     529 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -Ofast
+Solver         : gauss_jordan
+Configuration  : N=50000 p=300
+============================================================
+  Run 1/3 ... 530 ms
+  Run 2/3 ... 530 ms
+  Run 3/3 ... 530 ms
+
+  Runs: 3
+  Times: [530, 530, 530]
+  Average: 530.00 ms
+  Min:     530 ms
+  Max:     530 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -Ofast
+Solver         : gaussian
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 2358 ms
+  Run 2/3 ... 2332 ms
+  Run 3/3 ... 2367 ms
+
+  Runs: 3
+  Times: [2358, 2332, 2367]
+  Average: 2352.33 ms
+  Min:     2332 ms
+  Max:     2367 ms
+
+
+============================================================
+Compiler       : icx
+Optimization   : -Ofast
+Solver         : gauss_jordan
+Configuration  : N=2000 p=2000
+============================================================
+  Run 1/3 ... 2953 ms
+  Run 2/3 ... 2978 ms
+  Run 3/3 ... 2920 ms
+
+  Runs: 3
+  Times: [2953, 2978, 2920]
+  Average: 2950.33 ms
+  Min:     2920 ms
+  Max:     2978 ms
+
+
+############################################################
+#                    FINAL RESULTS                         #
+############################################################
+
+compiler  optimization  solver        N      p     average_ms  min_ms  max_ms
+gcc       -O0           gaussian      20000  50    90.00       88      92
+gcc       -O0           gauss_jordan  20000  50    88.67       88      90
+gcc       -O0           gaussian      50000  300   7790.00     7766    7823
+gcc       -O0           gauss_jordan  50000  300   7824.33     7780    7862
+gcc       -O0           gaussian      2000   2000  23246.33    23213   23299
+gcc       -O0           gauss_jordan  2000   2000  27932.67    27926   27937
+gcc       -O2           gaussian      20000  50    16.00       16      16
+gcc       -O2           gauss_jordan  20000  50    16.33       16      17
+gcc       -O2           gaussian      50000  300   1356.33     1355    1358
+gcc       -O2           gauss_jordan  50000  300   1364.67     1362    1367
+gcc       -O2           gaussian      2000   2000  5111.67     5071    5167
+gcc       -O2           gauss_jordan  2000   2000  6356.33     6314    6406
+gcc       -O3           gaussian      20000  50    8.00        8       8
+gcc       -O3           gauss_jordan  20000  50    8.00        8       8
+gcc       -O3           gaussian      50000  300   696.67      696     697
+gcc       -O3           gauss_jordan  50000  300   697.33      697     698
+gcc       -O3           gaussian      2000   2000  2831.00     2815    2842
+gcc       -O3           gauss_jordan  2000   2000  3562.33     3491    3637
+gcc       -Ofast        gaussian      20000  50    7.00        7       7
+gcc       -Ofast        gauss_jordan  20000  50    7.00        7       7
+gcc       -Ofast        gaussian      50000  300   646.00      638     660
+gcc       -Ofast        gauss_jordan  50000  300   640.00      638     642
+gcc       -Ofast        gaussian      2000   2000  2760.33     2752    2769
+gcc       -Ofast        gauss_jordan  2000   2000  3500.00     3427    3568
+icc       -O0           gaussian      20000  50    82.00       82      82
+icc       -O0           gauss_jordan  20000  50    82.33       82      83
+icc       -O0           gaussian      50000  300   7055.33     7032    7074
+icc       -O0           gauss_jordan  50000  300   7128.33     7106    7148
+icc       -O0           gaussian      2000   2000  19939.33    19847   20042
+icc       -O0           gauss_jordan  2000   2000  24859.33    24783   24936
+icc       -O2           gaussian      20000  50    7.00        7       7
+icc       -O2           gauss_jordan  20000  50    7.00        7       7
+icc       -O2           gaussian      50000  300   487.33      486     488
+icc       -O2           gauss_jordan  50000  300   488.00      487     489
+icc       -O2           gaussian      2000   2000  2516.33     2462    2570
+icc       -O2           gauss_jordan  2000   2000  3225.67     3132    3303
+icc       -O3           gaussian      20000  50    7.00        7       7
+icc       -O3           gauss_jordan  20000  50    7.00        7       7
+icc       -O3           gaussian      50000  300   452.67      452     453
+icc       -O3           gauss_jordan  50000  300   453.67      453     454
+icc       -O3           gaussian      2000   2000  2498.33     2460    2526
+icc       -O3           gauss_jordan  2000   2000  3230.67     3142    3293
+icc       -Ofast        gaussian      20000  50    7.00        7       7
+icc       -Ofast        gauss_jordan  20000  50    7.00        7       7
+icc       -Ofast        gaussian      50000  300   452.33      452     453
+icc       -Ofast        gauss_jordan  50000  300   454.33      454     455
+icc       -Ofast        gaussian      2000   2000  2529.00     2484    2559
+icc       -Ofast        gauss_jordan  2000   2000  3148.00     3107    3188
+icx       -O0           gaussian      20000  50    71.00       71      71
+icx       -O0           gauss_jordan  20000  50    71.00       71      71
+icx       -O0           gaussian      50000  300   6023.33     5978    6049
+icx       -O0           gauss_jordan  50000  300   6026.67     6006    6065
+icx       -O0           gaussian      2000   2000  18142.67    18112   18164
+icx       -O0           gauss_jordan  2000   2000  21893.00    21763   22106
+icx       -O2           gaussian      20000  50    8.00        8       8
+icx       -O2           gauss_jordan  20000  50    8.00        8       8
+icx       -O2           gaussian      50000  300   528.67      528     529
+icx       -O2           gauss_jordan  50000  300   530.00      530     530
+icx       -O2           gaussian      2000   2000  2358.67     2327    2408
+icx       -O2           gauss_jordan  2000   2000  3001.67     2982    3027
+icx       -O3           gaussian      20000  50    8.00        8       8
+icx       -O3           gauss_jordan  20000  50    8.00        8       8
+icx       -O3           gaussian      50000  300   528.67      528     529
+icx       -O3           gauss_jordan  50000  300   529.33      529     530
+icx       -O3           gaussian      2000   2000  2374.00     2346    2408
+icx       -O3           gauss_jordan  2000   2000  3054.67     2985    3127
+icx       -Ofast        gaussian      20000  50    9.00        9       9
+icx       -Ofast        gauss_jordan  20000  50    9.00        9       9
+icx       -Ofast        gaussian      50000  300   528.67      528     529
+icx       -Ofast        gauss_jordan  50000  300   530.00      530     530
+icx       -Ofast        gaussian      2000   2000  2352.33     2332    2367
+icx       -Ofast        gauss_jordan  2000   2000  2950.33     2920    2978
+
+############################################################
+# Results saved to:
+# benchmark_results/summary.csv
+############################################################
+
+
+*****************************************************************************
+*                                                                           *
+*                    JOB EFFICIENCY REPORT (seff 12279320)                   *
+*                                                                           *
+*****************************************************************************
+
+Job ID: 12279320
+Cluster: finisterrae3
+User/Group: curso373/ulc
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:13:26
+CPU Efficiency: 98.90% of 00:13:35 core-walltime
+Job Wall-clock time: 00:13:35
+Memory Utilized: 116.46 MB
+Memory Efficiency: 0.71% of 16.00 GB
+
+ +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ ++   Memory Efficiency is too small. Please review the requested memory. ++
+ ++ It seems that you do not need that much memory so we recommend        ++
+ ++ requesting less memory in other similar jobs.                         ++
+ +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 
+*****************************************************************************
+
