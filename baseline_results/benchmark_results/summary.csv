@@ -1,0 +1,6 @@
+compiler,optimization,solver,N,p,average_ms,min_ms,max_ms
+gcc,-O0,gaussian,20000,50,478.67,476,480
+gcc,-O0,gauss_jordan,20000,50,479.67,477,482
+gcc,-O0,gaussian,50000,300,94403.00,93475,95216
+gcc,-O0,gauss_jordan,50000,300,97484.00,93819,103913
+gcc,-O0,gaussian,2000,2000,69612.33,69048,69976

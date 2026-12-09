@@ -1,0 +1,16 @@
+
+ Performance counter stats for './linreg_base 50000 300 42 gaussian':
+
+    54,665,191,333      cycles:u                                                    
+    39,155,784,135      instructions:u            #    0.72  insn per cycle         
+     9,783,790,345      L1-dcache-loads:u                                           
+     8,900,590,881      L1-dcache-load-misses:u   #   90.97% of all L1-dcache accesses
+     5,098,684,029      LLC-loads:u                                                 
+       696,593,904      LLC-load-misses:u         #   13.66% of all LL-cache accesses
+
+      19.597875423 seconds time elapsed
+
+      19.525896000 seconds user
+       0.016972000 seconds sys
+
+

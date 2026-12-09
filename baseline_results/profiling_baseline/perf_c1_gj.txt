@@ -1,0 +1,16 @@
+
+ Performance counter stats for './linreg_base 20000 50 42 gauss_jordan':
+
+       675,495,296      cycles:u                                                    
+       613,199,851      instructions:u            #    0.91  insn per cycle         
+       152,919,630      L1-dcache-loads:u                                           
+        93,219,094      L1-dcache-load-misses:u   #   60.96% of all L1-dcache accesses
+        67,730,870      LLC-loads:u                                                 
+             5,590      LLC-load-misses:u         #    0.01% of all LL-cache accesses
+
+       0.246397448 seconds time elapsed
+
+       0.240513000 seconds user
+       0.002981000 seconds sys
+
+
