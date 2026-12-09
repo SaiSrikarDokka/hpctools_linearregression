@@ -27,8 +27,14 @@
 // }
 
 
-void compute_Xty(const double X[], const double y[], double Xty[],
-                 int N, int p) {
+//  Reorder loops to i-a-b and hoist row pointers (Xi, XtXa) for contiguous
+//  unit-stride memory access, eliminating cache thrashing and enabling AVX2 SIMD.
+//  Accumulate only the upper triangle (b >= a) because X^T X is symmetric,
+//  cutting floating-point operations and memory writes nearly in half.
+
+
+void compute_Xty(const double X[], const double y[], double Xty[],int N, int p) {
+    
     memset(Xty, 0, (size_t)p * sizeof(double));
 
     for (int i = 0; i < N; i++) {

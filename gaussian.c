@@ -106,10 +106,17 @@
 
 // }
 
-// Add restrict qualifiers, hoist row pointers out of inner loops, precompute inv_pivot, accumulate back-substitution in a scalar register, and skip already-zeroed columns (j > k) in Gauss-Jordan.
+// Add restrict qualifiers, hoist row pointers out of inner loops, precompute inv_pivot, accumulate back-substitution in a scalar register, 
+// and skip already-zeroed columns (j > k) in Gauss-Jordan.
+// 'restrict' keyword promises the compiler that row_i and row_k point to disjoint
+// memory slices (guaranteed because i > k and each row spans 'stride' elements).
+// This eliminates runtime pointer-aliasing checks (loop versioning) and
+// enables clean AVX2 SIMD vectorization of the inner row update.
+
 void gaussian_elimination_solve(const double *XtX, const double *Xty,
                                 double *beta, int p) {
     const size_t stride = (size_t)p + 1;
+    
     double *restrict aug = malloc((size_t)p * stride * sizeof(double));
     if (aug == NULL) {
         return;
@@ -156,7 +163,11 @@ void gaussian_elimination_solve(const double *XtX, const double *Xty,
 
     for (int i = p - 1; i >= 0; i--) {
         const double *restrict row_i = &aug[(size_t)i * stride];
-        double sum = row_i[p];
+//   Accumulate the dot product in a local scalar variable held in a
+//   CPU register instead of updating beta[i] in memory on every iteration.
+//   Eliminates memory-carried dependencies so the compiler can vectorize the
+//   inner loop with AVX2 and write beta[i] to memory only once.
+         double sum = row_i[p];
 
         for (int j = i + 1; j < p; j++) {
             sum -= row_i[j] * beta[j];

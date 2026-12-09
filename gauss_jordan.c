@@ -81,7 +81,11 @@
 //     }
 //     free(aug);
 // }
-
+// Add restrict qualifiers, hoist row pointers out of inner loops
+// 'restrict' keyword promises the compiler that row_i and row_k point to disjoint
+// memory slices (guaranteed because i > k and each row spans 'stride' elements).
+// This eliminates runtime pointer-aliasing checks (loop versioning) and
+// enables clean AVX2 SIMD vectorization of the inner row update.
 void gauss_jordan_solve(const double *XtX, const double *Xty,
                         double *beta, int p) {
     const size_t stride = (size_t)p + 1;
@@ -116,7 +120,9 @@ void gauss_jordan_solve(const double *XtX, const double *Xty,
                 row_p[j] = temp;
             }
         }
-
+    // Precompute the pivot reciprocal once per pivot row (strength reduction)
+    // to replace slow floating-point divisions with fast SIMD multiplications
+    // in the row-normalization and elimination loops.
         double inv_pivot = 1.0 / row_k[k];
         row_k[k] = 1.0;
         for (int j = k + 1; j <= p; j++) {
@@ -128,7 +134,6 @@ void gauss_jordan_solve(const double *XtX, const double *Xty,
             double *restrict row_i = &aug[(size_t)i * stride];
             double factor = row_i[k];
             row_i[k] = 0.0;
-
             for (int j = k + 1; j <= p; j++) {
                 row_i[j] -= factor * row_k[j];
             }

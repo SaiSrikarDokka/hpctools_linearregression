@@ -29,7 +29,11 @@
 //     }
 
 // }
-// Since $X^T X is symmetric, compute only the upper triangle (b >= a) and mirror the lower triangle once at the end.
+
+//   Mirror the upper triangle into the lower triangle in a single O(p^2) pass
+//   after the main O(N*p^2) loop finishes, exploiting matrix symmetry
+//   ((X^T X)_{ba} = (X^T X)_{ab}).
+ 
 void compute_XtX(const double X[], double XtX[], int N, int p) {
     memset(XtX, 0, (size_t)p * (size_t)p * sizeof(double));
 
